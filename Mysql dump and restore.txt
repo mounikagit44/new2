@@ -1,0 +1,13 @@
+Connect Mysql database container from Host
+
+mysql -h 127.0.0.1 -P 6306 -u cydb -p
+
+
+Restore Using mysql Client on Host
+
+mysql -h 127.0.0.1 -P 6306 -u cydb -pcyd cyserverlive3_0109 < cy_server_live331082025.sql
+
+
+Dump database from host
+
+mysqldump --column-statistics=0 --events -h 164.52.194.248 -P6306 -u cydb -pcydb@123 -R cy_v3.2_npcil > cy_v3.2_npcil-14-08-25.sql
